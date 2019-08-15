@@ -1,0 +1,1 @@
+# A document where we share what problems arise and how do did we solve them so others won't waste time trying to solve the same problem.
